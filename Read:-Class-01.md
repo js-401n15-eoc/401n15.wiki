@@ -4,7 +4,7 @@ Things I learned from readings:
 - tests: install jest and eslint, npm  test (run test suite once), npm run test-watch (continually test code changes)
 
 ## package.json contents (maybe IMPORTANT?!)
-``
+```
   ...
   "scripts": {
     "start": "node index.js",
@@ -13,13 +13,13 @@ Things I learned from readings:
     "test-watch": "jest --watchAll --verbose --coverage"
   },
   ...
-``
+```
 
 ## GitHub Actions (IMPORTANT)
 - configure actions with rule file (.yml)
 Example .yml:
 
-``
+```
 name: Node CI
 
 on: [push,pull_request]
@@ -46,5 +46,5 @@ jobs:
         npm test
       env:
         CI: true
-``
+```
 
