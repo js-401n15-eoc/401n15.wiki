@@ -17,6 +17,7 @@ Things I learned from readings:
 
 ## GitHub Actions (IMPORTANT)
 - configure actions with rule file (.yml)
+
 Example .yml:
 
 ```
