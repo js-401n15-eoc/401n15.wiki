@@ -14,8 +14,7 @@
 ## Inheritance
 Example:
 
-``
-
+```
 class Animal {
   constructor(name) {
     this.name  = name;
@@ -29,8 +28,7 @@ class Bird extends Animal {
   // Birds can also do their own thing.
   fly() {}
 }
-
-``
+```
 
 ## Error Cheat Sheet
 - ReferenceError: an attempt was made to access a variable that is not defined
