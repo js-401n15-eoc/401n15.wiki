@@ -12,7 +12,8 @@
 - ex: squaring nums without (arr2.push(arr1[i] * arr1[i]);) vs. with (map)
 
 ## Inheritance
-- Example:
+Example:
+
 
 ``
 class Animal {
