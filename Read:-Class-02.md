@@ -31,11 +31,7 @@ class Bird extends Animal {
 ``
 
 ## Error Cheat Sheet
-``
-Type 	Reason
-Error 	generic error
-ReferenceError 	an attempt was made to access a variable that is not defined
-SyntaxError 	the javascript is not valid
-TypeError 	a provided argument was no the allowable type
-SystemError 	a NodeJS error that occurs when a system error has occurred
-``
+- ReferenceError: an attempt was made to access a variable that is not defined
+- SyntaxError: the javascript is not valid
+- TypeError: a provided argument was no the allowable type
+- SystemError: a NodeJS error that occurs when a system error has occurred
